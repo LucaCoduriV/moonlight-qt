@@ -37,6 +37,8 @@ public:
 
     Q_INVOKABLE void quitRunningApp();
 
+    QString getComputerUuid() const { return m_Computer->uuid; }
+
     Q_INVOKABLE void setAppHidden(int appIndex, bool hidden);
 
     Q_INVOKABLE void setAppDirectLaunch(int appIndex, bool directLaunch);

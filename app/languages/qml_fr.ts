@@ -55,6 +55,78 @@
         <source>Are you sure you want to quit %1? Any unsaved progress will be lost.</source>
         <translation>Êtes-vous sûr de vouloir arrêter %1&#x202f;? Tout progrès non enregistré sera perdu.</translation>
     </message>
+    <message>
+        <source>%1 is no longer available</source>
+        <translation>%1 n&apos;est plus disponible</translation>
+    </message>
+    <message>
+        <source>Resume</source>
+        <translation>Reprendre</translation>
+    </message>
+    <message>
+        <source>Play</source>
+        <translation>Jouer</translation>
+    </message>
+    <message>
+        <source>Stop starting it automatically</source>
+        <translation>Ne plus le lancer automatiquement</translation>
+    </message>
+    <message>
+        <source>Start it automatically</source>
+        <translation>Le lancer automatiquement</translation>
+    </message>
+    <message>
+        <source>Show this game again</source>
+        <translation>Afficher ce jeu de nouveau</translation>
+    </message>
+    <message>
+        <source>To see hidden games, open the PC&apos;s options and choose %1.</source>
+        <translation>Pour voir les jeux masqués, ouvrez les options du PC et choisissez %1.</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fermer</translation>
+    </message>
+    <message>
+        <source>Options</source>
+        <translation>Options</translation>
+    </message>
+    <message>
+        <source>All games</source>
+        <translation>Tous les jeux</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Paramètres</translation>
+    </message>
+    <message>
+        <source>Loading games</source>
+        <translation>Chargement des jeux</translation>
+    </message>
+    <message>
+        <source>No games here yet</source>
+        <translation>Aucun jeu pour l&apos;instant</translation>
+    </message>
+    <message>
+        <source>Add games in Sunshine on %1 and they will show up here.</source>
+        <translation>Ajoutez des jeux dans Sunshine sur %1, ils apparaîtront ici.</translation>
+    </message>
+    <message>
+        <source>Quit the running game?</source>
+        <translation>Quitter le jeu en cours ?</translation>
+    </message>
+    <message>
+        <source>Quit and play %1</source>
+        <translation>Quitter et jouer à %1</translation>
+    </message>
+    <message>
+        <source>Quit</source>
+        <translation>Quitter</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuler</translation>
+    </message>
 </context>
 <context>
     <name>CliPair</name>
@@ -103,6 +175,18 @@
         <location filename="../gui/CliStartStreamSegue.qml" line="78"/>
         <source>Are you sure you want to quit %1? Any unsaved progress will be lost.</source>
         <translation>Êtes-vous sûr de vouloir arrêter %1&#x202f;? Tout progrès non enregistré sera perdu.</translation>
+    </message>
+    <message>
+        <source>Quit the running game?</source>
+        <translation>Quitter le jeu en cours ?</translation>
+    </message>
+    <message>
+        <source>Quit</source>
+        <translation>Quitter</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuler</translation>
     </message>
 </context>
 <context>
@@ -349,6 +433,98 @@
         <location filename="../gui/PcView.qml" line="351"/>
         <source>Enter the new name for this PC:</source>
         <translation>Saisissez le nouveau nom de ce PC :</translation>
+    </message>
+    <message>
+        <source>Choose a PC</source>
+        <translation>Choisir un PC</translation>
+    </message>
+    <message>
+        <source>Includes the games you have hidden</source>
+        <translation>Avec les jeux que vous avez masqués</translation>
+    </message>
+    <message>
+        <source>Waking up %1. This can take a minute.</source>
+        <translation>Réveil de %1. Cela peut prendre une minute.</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fermer</translation>
+    </message>
+    <message>
+        <source>Add a PC</source>
+        <translation>Ajouter un PC</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <translation>Paramètres</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>Aide</translation>
+    </message>
+    <message>
+        <source>Looking for PCs on your network…</source>
+        <translation>Recherche de PC sur votre réseau…</translation>
+    </message>
+    <message>
+        <source>Sunshine or GeForce Experience must be running on the PC. If it doesn&apos;t show up here, add it with its IP address.</source>
+        <translation>Sunshine ou GeForce Experience doit être lancé sur le PC. S&apos;il n&apos;apparaît pas ici, ajoutez-le avec son adresse IP.</translation>
+    </message>
+    <message>
+        <source>Checking…</source>
+        <translation>Vérification…</translation>
+    </message>
+    <message>
+        <source>Not paired yet</source>
+        <translation>À appairer</translation>
+    </message>
+    <message>
+        <source>Online, game running</source>
+        <translation>En ligne, jeu en cours</translation>
+    </message>
+    <message>
+        <source>Open</source>
+        <translation>Ouvrir</translation>
+    </message>
+    <message>
+        <source>Options</source>
+        <translation>Options</translation>
+    </message>
+    <message>
+        <source>Delete %1?</source>
+        <translation>Supprimer %1 ?</translation>
+    </message>
+    <message>
+        <source>You can add it again later, but you will have to pair it again if it was removed on the PC too.</source>
+        <translation>Vous pourrez l&apos;ajouter de nouveau, mais il faudra l&apos;appairer encore s&apos;il a aussi été retiré sur le PC.</translation>
+    </message>
+    <message>
+        <source>Delete</source>
+        <translation>Supprimer</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuler</translation>
+    </message>
+    <message>
+        <source>Rename</source>
+        <translation>Renommer</translation>
+    </message>
+    <message>
+        <source>Enter the PC&apos;s IP address or name. Sunshine or GeForce Experience must be running on it.</source>
+        <translation>Entrez l&apos;adresse IP ou le nom du PC. Sunshine ou GeForce Experience doit y être lancé.</translation>
+    </message>
+    <message>
+        <source>Add</source>
+        <translation>Ajouter</translation>
+    </message>
+    <message>
+        <source>Connecting to %1…</source>
+        <translation>Connexion à %1…</translation>
+    </message>
+    <message>
+        <source>Details</source>
+        <translation>Détails</translation>
     </message>
 </context>
 <context>
@@ -1192,6 +1368,82 @@
         <source>Automatically detect blocked connections (Recommended)</source>
         <translation>Détecter automatiquement les connexions bloquées (recommandé)</translation>
     </message>
+    <message>
+        <source>%1 Mbps</source>
+        <translation>%1 Mbit/s</translation>
+    </message>
+    <message>
+        <source>Video</source>
+        <translation>Vidéo</translation>
+    </message>
+    <message>
+        <source>Resolution</source>
+        <translation>Résolution</translation>
+    </message>
+    <message>
+        <source>Frame rate</source>
+        <translation>Images par seconde</translation>
+    </message>
+    <message>
+        <source>Video bitrate</source>
+        <translation>Débit vidéo</translation>
+    </message>
+    <message>
+        <source>Audio</source>
+        <translation>Audio</translation>
+    </message>
+    <message>
+        <source>Gamepad</source>
+        <translation>Manette</translation>
+    </message>
+    <message>
+        <source>Mouse and touch</source>
+        <translation>Souris et tactile</translation>
+    </message>
+    <message>
+        <source>Off</source>
+        <translation>Désactivé</translation>
+    </message>
+    <message>
+        <source>Host PC</source>
+        <translation>PC hôte</translation>
+    </message>
+    <message>
+        <source>Interface</source>
+        <translation>Interface</translation>
+    </message>
+    <message>
+        <source>Advanced</source>
+        <translation>Avancé</translation>
+    </message>
+    <message>
+        <source>Renderer</source>
+        <translation>Moteur de rendu</translation>
+    </message>
+    <message>
+        <source>Version %1</source>
+        <translation>Version %1</translation>
+    </message>
+    <message>
+        <source>Done</source>
+        <translation>Terminé</translation>
+    </message>
+    <message>
+        <source>Custom resolution: width</source>
+        <translation>Résolution personnalisée : largeur</translation>
+    </message>
+    <message>
+        <source>Next</source>
+        <translation>Suivant</translation>
+    </message>
+    <message>
+        <source>Custom resolution: height</source>
+        <translation>Résolution personnalisée : hauteur</translation>
+    </message>
+    <message>
+        <source>The width is %1.</source>
+        <translation>La largeur est %1.</translation>
+    </message>
 </context>
 <context>
     <name>StreamSegue</name>
@@ -1323,6 +1575,77 @@
         <location filename="../gui/main.qml" line="487"/>
         <source>Are you sure you want to quit?</source>
         <translation>Êtes-vous sûr de vouloir quitter&#x202f;?</translation>
+    </message>
+    <message>
+        <source>Quit</source>
+        <translation>Quitter</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuler</translation>
+    </message>
+</context>
+<context>
+    <name>Cover</name>
+    <message>
+        <source>Running</source>
+        <translation>En cours</translation>
+    </message>
+</context>
+<context>
+    <name>ErrorSheet</name>
+    <message>
+        <source>Something went wrong</source>
+        <translation>Un problème est survenu</translation>
+    </message>
+    <message>
+        <source>Help</source>
+        <translation>Aide</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <translation>Fermer</translation>
+    </message>
+</context>
+<context>
+    <name>PairScene</name>
+    <message>
+        <source>Pair with %1</source>
+        <translation>Appairer %1</translation>
+    </message>
+    <message>
+        <source>On the PC, open the Sunshine web page, go to PIN and enter this code.</source>
+        <translation>Sur le PC, ouvrez la page web de Sunshine, allez dans PIN et entrez ce code.</translation>
+    </message>
+    <message>
+        <source>Waiting for the PC…</source>
+        <translation>En attente du PC…</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuler</translation>
+    </message>
+</context>
+<context>
+    <name>Sheet</name>
+    <message>
+        <source>Close</source>
+        <translation>Fermer</translation>
+    </message>
+</context>
+<context>
+    <name>TextSheet</name>
+    <message>
+        <source>OK</source>
+        <translation>OK</translation>
+    </message>
+    <message>
+        <source>Space</source>
+        <translation>Espace</translation>
+    </message>
+    <message>
+        <source>Cancel</source>
+        <translation>Annuler</translation>
     </message>
 </context>
 </TS>

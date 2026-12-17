@@ -1,15 +1,15 @@
-import QtQuick 2.0
-import QtQuick.Controls 2.2
+import QtQuick 2.15
+import QtQuick.Controls 2.15
 
 import ComputerManager 1.0
 
 Item {
     function onSearchingComputer() {
-        stageLabel.text = qsTr("Establishing connection to PC...")
+        scene.text = qsTr("Establishing connection to PC...")
     }
 
     function onSearchingApp() {
-        stageLabel.text = qsTr("Loading app list...")
+        scene.text = qsTr("Loading app list...")
     }
 
     function onSessionCreated(appName, session) {
@@ -35,8 +35,6 @@ Item {
 
     StackView.onActivated: {
         if (!launcher.isExecuted()) {
-            toolBar.visible = false
-
             launcher.searchingComputer.connect(onSearchingComputer)
             launcher.searchingApp.connect(onSearchingApp)
             launcher.sessionCreated.connect(onSessionCreated)
@@ -46,26 +44,12 @@ Item {
         }
     }
 
-    Row {
-        anchors.centerIn: parent
-        spacing: 5
-
-        BusyIndicator {
-            id: stageSpinner
-            running: visible
-        }
-
-        Label {
-            id: stageLabel
-            height: stageSpinner.height
-            font.pointSize: 20
-            verticalAlignment: Text.AlignVCenter
-
-            wrapMode: Text.Wrap
-        }
+    Scene {
+        id: scene
+        anchors.fill: parent
     }
 
-    ErrorMessageDialog {
+    ErrorSheet {
         id: errorDialog
 
         onClosed: {
@@ -73,19 +57,25 @@ Item {
         }
     }
 
-    NavigableMessageDialog {
+    Sheet {
         id: quitAppDialog
-        text:qsTr("Are you sure you want to quit %1? Any unsaved progress will be lost.").arg(appName)
-        standardButtons: Dialog.Yes | Dialog.No
+        title: qsTr("Quit the running game?")
+        message: qsTr("Are you sure you want to quit %1? Any unsaved progress will be lost.").arg(appName)
         property string appName : ""
+        property bool confirmed : false
+        actions: [
+            { text: qsTr("Quit"), run: quitApp },
+            { text: qsTr("Cancel") }
+        ]
 
         function quitApp() {
+            confirmed = true
             var component = Qt.createComponent("QuitSegue.qml")
             var params = {"appName": appName, "quitRunningAppFn": function() { launcher.quitRunningApp() }}
             stackView.push(component.createObject(stackView, params))
         }
 
-        onAccepted: quitApp()
-        onRejected: Qt.quit()
+        // However it was dismissed
+        onClosed: if (!confirmed) Qt.quit()
     }
 }

@@ -1,23 +1,20 @@
 <RCC>
     <qresource prefix="/">
-        <file>res/ic_videogame_asset_white_48px.svg</file>
-        <file>res/desktop_windows-48px.svg</file>
-        <file>res/ic_add_to_queue_white_48px.svg</file>
-        <file>res/baseline-lock-24px.svg</file>
-        <file>res/play_arrow_FILL1_wght700_GRAD200_opsz48.svg</file>
-        <file>res/baseline-warning-24px.svg</file>
-        <file>res/warning_FILL1_wght300_GRAD200_opsz24.svg</file>
-        <file>res/stop_FILL1_wght700_GRAD200_opsz48.svg</file>
         <file>res/no_app_image.png</file>
-        <file>res/settings.svg</file>
-        <file>res/arrow_left.svg</file>
-        <file>res/question_mark.svg</file>
-        <file>res/moonlight.svg</file>
-        <file>res/update.svg</file>
-        <file>res/baseline-help_outline-24px.svg</file>
-        <file>res/baseline-error_outline-24px.svg</file>
-        <file>res/baseline-check_circle_outline-24px.svg</file>
-        <file>res/discord.svg</file>
+        <file alias="res/moonlit.svg">res/io.github.lucacoduriv.moonlit.svg</file>
+        <!-- The name the streaming window looks for -->
+        <file alias="res/moonlight.svg">res/io.github.lucacoduriv.moonlit.svg</file>
+        <file>res/ui/add.svg</file>
+        <file>res/ui/back.svg</file>
+        <file>res/ui/check.svg</file>
+        <file>res/ui/down.svg</file>
+        <file>res/ui/erase.svg</file>
+        <file>res/ui/help.svg</file>
+        <file>res/ui/logo.svg</file>
+        <file>res/ui/pc.svg</file>
+        <file>res/ui/settings.svg</file>
+        <file>res/ui/shift.svg</file>
+        <file>res/ui/spinner.svg</file>
         <file>languages/qml_de.ts</file>
         <file>languages/qml_de.qm</file>
         <file>languages/qml_fr.ts</file>
@@ -81,6 +78,7 @@
     </qresource>
     <qresource prefix="/data">
         <file alias="gamecontrollerdb.txt">SDL_GameControllerDB/gamecontrollerdb.txt</file>
+        <file alias="Outfit.ttf">Outfit.ttf</file>
         <file alias="ModeSeven.ttf">ModeSeven.ttf</file>
         <file alias="egl_nv12.frag">shaders/egl_nv12.frag</file>
         <file alias="egl_opaque.frag">shaders/egl_opaque.frag</file>

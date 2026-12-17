@@ -1,3 +1,35 @@
+# Moonlit
+
+Moonlit is an unofficial fork of [Moonlight PC](https://github.com/moonlight-stream/moonlight-qt) with a new interface made for handhelds, gamepads and touch. Streaming, decoding, input and pairing are Moonlight's own code, unchanged, from version 6.2.0. All credit for them goes to the [Moonlight Game Streaming Team](https://moonlight-stream.org).
+
+![The library](docs/screenshots/library.jpg)
+
+| Choose a PC | All games | Settings |
+| --- | --- | --- |
+| ![PC list](docs/screenshots/pcs.jpg) | ![All games](docs/screenshots/all-games.jpg) | ![Settings](docs/screenshots/settings.jpg) |
+
+The PCs and games in the pictures are made up.
+
+- Your games are a row of box art: the one that is running first, then those you played last. Down shows all of them.
+- A opens, B goes back, X shows the options, Y opens the settings. Touch, mouse and keyboard work everywhere too.
+- It installs beside the normal Moonlight, with its own settings and its own pairing.
+
+### Build the Flatpak
+
+```bash
+git clone --recursive -b moonlit-ui https://github.com/LucaCoduriV/moonlight-qt.git
+cd moonlight-qt
+flatpak-builder --user --install --install-deps-from=flathub --force-clean ../moonlit-build app/deploy/linux/flatpak/io.github.lucacoduriv.moonlit.json
+```
+
+This is the only build of Moonlit that has been tested. Please report problems with Moonlit [here](https://github.com/LucaCoduriV/moonlight-qt/issues), not to Moonlight.
+
+Moonlit is under the [GPL-3.0](LICENSE), like Moonlight. The typeface is [Outfit](https://github.com/Outfitio/Outfit-Fonts), under the [SIL Open Font License](licenses/Outfit-OFL.txt).
+
+The rest of this page is Moonlight's own.
+
+---
+
 # Moonlight PC
 
 [Moonlight PC](https://moonlight-stream.org) is an open source PC client for NVIDIA GameStream and [Sunshine](https://github.com/LizardByte/Sunshine).

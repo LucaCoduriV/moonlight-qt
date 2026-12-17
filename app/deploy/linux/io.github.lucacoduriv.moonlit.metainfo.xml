@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+	<id>io.github.lucacoduriv.moonlit</id>
+	<metadata_license>CC0-1.0</metadata_license>
+	<project_license>GPL-3.0-or-later AND OFL-1.1</project_license>
+	<name>Moonlit</name>
+	<summary>Moonlight game streaming with a library made for handhelds and gamepads</summary>
+	<description>
+		<p>Moonlit streams games from a PC that runs Sunshine or GeForce Experience. It is an unofficial fork of Moonlight with a new interface: your games are a row of box art, and every screen works with a gamepad, a touchscreen, or a mouse and keyboard.</p>
+		<p>Streaming itself is Moonlight's, unchanged.</p>
+	</description>
+	<url type="homepage">https://github.com/LucaCoduriV/moonlight-qt</url>
+	<url type="bugtracker">https://github.com/LucaCoduriV/moonlight-qt/issues</url>
+	<url type="vcs-browser">https://github.com/LucaCoduriV/moonlight-qt</url>
+	<developer id="io.github.lucacoduriv">
+		<name>Moonlit, based on the work of the Moonlight Game Streaming Team</name>
+	</developer>
+	<launchable type="desktop-id">io.github.lucacoduriv.moonlit.desktop</launchable>
+	<provides>
+		<binary>moonlit</binary>
+	</provides>
+	<content_rating type="oars-1.1" />
+	<releases>
+		<release version="6.2.0" date="2026-12-17">
+			<description>
+				<p>First version, based on Moonlight 6.2.0.</p>
+			</description>
+		</release>
+	</releases>
+</component>
